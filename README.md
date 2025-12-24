@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nori Craft
+
+A landing page for an organic ramen eatery, featuring Tesla-inspired minimalism with Claude's warm aesthetic.
+
+![Next.js](https://img.shields.io/badge/Next.js-16.1-black?style=flat-square&logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38B2AC?style=flat-square&logo=tailwind-css)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript)
+
+## Preview
+
+**Design Direction**: "Refined Industrial Warmth" — the tension between cold tech precision and warm organic craft.
+
+### Features
+
+- Massive responsive typography (up to 11rem headlines)
+- Scroll-triggered animations with Intersection Observer
+- Floating glass-morphic navigation
+- Featured menu cards with inverted themes
+- Dark philosophy section with giant watermarks
+- Warm cream backgrounds with terracotta accents
+
+## Tech Stack
+
+- **Framework**: Next.js 16.1 (App Router)
+- **UI**: React 19, shadcn/ui components
+- **Styling**: Tailwind CSS v4
+- **Typography**: Unbounded (display) + Outfit (body)
+- **Language**: TypeScript
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── globals.css      # Theme variables, animations
+│   ├── layout.tsx       # Root layout, fonts
+│   └── page.tsx         # Landing page components
+├── components/
+│   └── ui/              # shadcn components
+└── lib/
+    └── utils.ts         # Utility functions
+```
 
-## Learn More
+## Design System
 
-To learn more about Next.js, take a look at the following resources:
+### Color Palette
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Token | Light | Dark | Usage |
+|-------|-------|------|-------|
+| `--background` | `#FFFCF9` | `#0D0D0D` | Page background |
+| `--foreground` | `#1A1A1A` | `#FAFAFA` | Primary text |
+| `--coral` | `#DA7756` | `#DA7756` | Accent color |
+| `--cream` | `#FEF8F3` | `#151311` | Hover states |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Typography
 
-## Deploy on Vercel
+- **Display**: Unbounded — bold, geometric, modern
+- **Body**: Outfit — clean, readable, approachable
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Sections
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Hero** — Massive "Pure craft" headline with floating stats card
+2. **Menu** — Four bowls grid with featured signature dish
+3. **Philosophy** — Dark section with "Less, but better" messaging
+4. **Location** — Contact info with styled map placeholder
+5. **Footer** — Minimal with social links
+
+## Development
+
+This project was built using:
+
+- **Claude Code** — AI pair programming
+- **Anthropic frontend-design skill** — Design guidance
+- **Claude in Chrome** — Browser automation & visual testing
+
+See [DESIGN.md](./DESIGN.md) for detailed design documentation.
+
+## Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/az9713/nori-craft)
+
+## License
+
+MIT
